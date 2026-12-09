@@ -46,6 +46,32 @@ TEXT: 서머 스플래시 박스
 RESOURCE ID: bundle.summer.splash.box.2_title
 TEXT: 서머 스플래시 디럭스 박스
 
+RESOURCE ID: chingling_hatch_day_event_name
+TEXT: 랑딸랑 부화데이
+
+RESOURCE ID: chingling_hatch_day_free_tr_title
+TEXT: 랑딸랑 부화데이 시간제한 리서치
+
+RESOURCE ID: chingling_hatch_day_paid_tr_title
+TEXT: 랑딸랑 부화데이 프리미엄 시간제한 리서치
+
+RESOURCE ID: chingling_hatch_day_ticket_description
+TEXT: 현지시간 2026년 12월 26일 11시~17시에 랑딸랑 부화 데이 프리미엄 시간제한 리서치를 진행하기 위한 티켓.
+
+RESOURCE ID: chingling_hatch_day_ticket_details
+TEXT: 이 티켓은 자동으로 활성화되어 현지시간 12월 26일 랑딸랑 부화 데이 프리미엄 시간제한 리서치가 지행됩니다.
+
+RESOURCE ID: chingling_hatch_day_ticket_rewards
+TEXT: <b>받을 수 있는 리워드:</b>
+- 슈퍼 부화장치 2개
+- 별의조각 1개
+- 10,000XP
+- 별의모래 5,000<b>적용 되는 보너스</b>
+- 알 부화 거리 1/4
+
+RESOURCE ID: chingling_hatch_day_ticket_title
+TEXT: 랑딸랑 부화데이 프리미엄 시간제한 리서치 티켓
+
 RESOURCE ID: city_manhole_486
 TEXT: 시부카와
 
@@ -69,6 +95,21 @@ TEXT: 시만토
 
 RESOURCE ID: city_manhole_493
 TEXT: 이노
+
+RESOURCE ID: city_manhole_494
+TEXT: Kunigami
+
+RESOURCE ID: city_manhole_495
+TEXT: Tatebayashi
+
+RESOURCE ID: city_manhole_496
+TEXT: shimonita
+
+RESOURCE ID: city_manhole_497
+TEXT: Kitadaito
+
+RESOURCE ID: city_manhole_498
+TEXT: Ogimi
 
 RESOURCE ID: collections_filter_group_key
 TEXT: 컬렉션
@@ -105,6 +146,9 @@ TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/clone-special-raid
 
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/community-day-december-2026">웹사이트</a>에서 확인해 주세요.
+
+RESOURCE ID: details_link_key_chingling_hatch_day_2026dec
+TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/chingling-hatch-day-2026">웹사이트</a>에서 확인해 주세요.
 
 RESOURCE ID: details_link_key_gotour2027
 TEXT: 자세한 내용은 <a href="https://pokemongo.com/gotour/global">웹사이트</a>에서 확인해 주세요.
@@ -345,6 +389,30 @@ TEXT: GO패스 디럭스: 열대낙원을 구매하면 다음 리워드를 받�
 - 이상한사탕XL
 - 기타
 
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_details_link
+TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/winter-holiday-2026">웹사이트</a>에서 확인해 주세요.
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_event_duration
+TEXT: 12월 22일~28일
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_premium_banner_bottom
+TEXT: 랭크 15에서 받을 수 있다
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_premium_banner_middle
+TEXT: 홀리데이 머리띠
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_track_upgrade_header_description
+TEXT: 추가 리워드를 받을 수 있고 랭크 15에서 <b>홀리데이 머리띠</b>가 잠금 해제!
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_upgrade_description
+TEXT: GO패스 디럭스: 윈터를 구매하면 다음 리워드를 받을 수 있습니다!
+
+- 이벤트와 어울리는 포켓몬과의 만남
+- 프리미엄 배틀패스
+- 얼음귀신 메가 에너지 1,000
+- 이상한사탕XL
+- 기타
+
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
 TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">웹사이트</a>에서 확인해 주세요.
 
@@ -366,6 +434,15 @@ TEXT: GO패스 디럭스: 콜라보 이벤트를 구매하면 다음 리워드�
 - 이상한사탕XL
 - 기타
 
+RESOURCE ID: live_ops_event_pass_winter_holiday_base_track_title
+TEXT: GO패스: 윈터
+
+RESOURCE ID: live_ops_event_pass_winter_holiday_deluxe_plus_6_ranks_title
+TEXT: GO패스 디럭스: 윈터 + 6랭크
+
+RESOURCE ID: live_ops_event_pass_winter_holiday_deluxe_track_title
+TEXT: GO패스 디럭스: 윈터
+
 RESOURCE ID: mega_2026_missing_raid_entry_toast
 TEXT: 리모트 레이드패스가 없습니다!
 
@@ -379,10 +456,10 @@ RESOURCE ID: mega_clefable_raid_day_timed_research
 TEXT: 픽시 슈퍼 메가 레이드 데이 시간제한 리서치
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for ko-KR
-at SHA 587f2b6fc56
-Pipeline 4168546, job 61482827
-Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for ko-KR
+at SHA ef3df5b9603
+Pipeline 4179398, job 61623702
+Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: moonblast_base_increased_level_bonus
 TEXT: 슈퍼 맥스 레벨이 된 메가픽시의 CP가 올라갑니다(11월 30일 12시~12월 13일 12시 PST)
@@ -392,6 +469,48 @@ TEXT: 문포스의 위력이 증가(11월 30일 12시~ 12월 13일 12시 PST)
 
 RESOURCE ID: move_name_0616
 TEXT: 물붓기
+
+RESOURCE ID: new_years_2027_tr_a_description
+TEXT: 커브볼을 던지면 캐이시와 만날 수 있습니다!
+
+RESOURCE ID: new_years_2027_tr_a_title
+TEXT: 캐이시
+
+RESOURCE ID: new_years_2027_tr_b_description
+TEXT: 포켓스톱을 돌리면 에이팜과 만날 수 있습니다!
+
+RESOURCE ID: new_years_2027_tr_b_title
+TEXT: 에이팜
+
+RESOURCE ID: new_years_2027_tr_branch_dialog
+TEXT: 새해 시작, 눈앞에 펼쳐진 갈림길. 당신이라면 어떤 길을 선택하겠습니까?
+
+RESOURCE ID: new_years_2027_tr_branch_prompt
+TEXT: 새해를 같이 맞이할 포켓몬을 선택하세요
+
+RESOURCE ID: new_years_2027_tr_c_description
+TEXT: 나무열매를 사용하면 누리공과 만날 수 있습니다!
+
+RESOURCE ID: new_years_2027_tr_c_title
+TEXT: 누리공
+
+RESOURCE ID: new_years_2027_tr_title
+TEXT: 새해 2027
+
+RESOURCE ID: new_years_2027_tr_title_no_pagination
+TEXT: 새해 2027 시간제한 리서치
+
+RESOURCE ID: new_years_2027_tr_title_one
+TEXT: 새해 2027 시간제한 리서치(1/3)
+
+RESOURCE ID: new_years_2027_tr_title_three
+TEXT: 새해 2027 시간제한 리서치(3/3)
+
+RESOURCE ID: new_years_2027_tr_title_two
+TEXT: 새해 2027 시간제한 리서치(2/3)
+
+RESOURCE ID: no_take_me_to_settings
+TEXT: NO, TAKE ME TO SETTINGS
 
 RESOURCE ID: phenomenaandeffects_filter_group_key
 TEXT: 변화와 효과 등
@@ -473,6 +592,11 @@ TEXT: 포켓몬 이름이 각 언어로 어떻게 표현하는지 아십니까?
 
 RESOURCE ID: pokemon_search_did_you_mean
 TEXT: 혹시.... 
+
+RESOURCE ID: premium_gift_ftue_desc
+TEXT: 숍에서 구매해서 프렌드에게 보낼 수 있는 선물의 종류가 늘었습니다!
+
+ 프렌드가 게임내 숍에서 구매한 선물을 받겠습니까? 설정은 나중에 언제라도 변경할 수 있습니다.
 
 RESOURCE ID: ptr_2026_bonus_name_chips
 TEXT: 시간제한 리서치로 잡은 포켓몬에게 선택한 언어로 이름이 표시되는 태그가 붙어 있다.
@@ -1328,4 +1452,7 @@ TEXT: 충전 처리 에러입니다. web store 설정을 확인해 주세요.
 
 RESOURCE ID: webstore_auto_refill_notification
 TEXT: 자동 충전을 시작하여 {0}포켓코인이 추가되었습니다.
+
+RESOURCE ID: winter_holiday_event_title
+TEXT: 윈터 이벤트
 
